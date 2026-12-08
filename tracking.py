@@ -1,19 +1,43 @@
 import sys
 from pathlib import Path
+import shutil
 import tempfile
 import urllib.request
 import zipfile
 import cv2
 import numpy as np
-ROOT = Path(__file__).resolve().parent
+from app_paths import bundled_model_path, model_path, resource_root
+
+ROOT = resource_root()
 MODEL_URL = "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task"
-DEFAULT_MODEL = ROOT / "models/hand_landmarker.task"
-def ensure_model(path=DEFAULT_MODEL):
+DEFAULT_MODEL = model_path()
+
+
+def ensure_model(path=None):
+    path = Path(path) if path is not None else DEFAULT_MODEL
     path = Path(path).expanduser().resolve()
     if path.is_file():
         if not zipfile.is_zipfile(path):
             raise RuntimeError(f"Invalid model bundle: {path}. Remove it and run again.")
         return path
+
+    bundled = bundled_model_path()
+    if bundled.is_file() and bundled.resolve() != path:
+        if not zipfile.is_zipfile(bundled):
+            raise RuntimeError(f"Invalid bundled model: {bundled}")
+        temporary = None
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.NamedTemporaryFile(dir=path.parent, suffix=".copy", delete=False) as output:
+                temporary = Path(output.name)
+            shutil.copyfile(bundled, temporary)
+            temporary.replace(path)
+            return path
+        except OSError as exc:
+            raise RuntimeError(f"Could not install bundled model: {exc}") from exc
+        finally:
+            if temporary is not None:
+                temporary.unlink(missing_ok=True)
     temporary = None
     try:
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -50,9 +74,15 @@ def create_landmarker(model):
 
 
 def camera_help(index):
-    return (f"Cannot read camera {index}. Close other camera apps and try --camera 1.\n"
-            "On macOS: System Settings > Privacy & Security > Camera; enable the app "
-            "launching Python (Terminal, your IDE, or Codex), then restart that app.")
+    message = (f"Cannot read camera {index}. Close other camera apps and try --camera 1.\n"
+               "Check that the camera is connected and not in use by another application.")
+    if sys.platform == "win32":
+        return message + ("\nWindows: Settings > Privacy & security > Camera; enable Camera access "
+                          "and Let desktop apps access your camera.")
+    if sys.platform == "darwin":
+        return message + ("\nmacOS: System Settings > Privacy & Security > Camera; allow the app "
+                          "launching Python, then restart that app.")
+    return message
 
 
 HAND_CONNECTIONS =(
@@ -65,10 +95,20 @@ HAND_CONNECTIONS =(
 
 
 def open_camera(index=0):
-    backend = cv2.CAP_AVFOUNDATION if sys.platform == 'darwin' else cv2.CAP_ANY
-    camera = cv2.VideoCapture(index, backend)
-    if not camera.isOpened():
-        camera.release()
+    if sys.platform == "darwin":
+        backends = (cv2.CAP_AVFOUNDATION, cv2.CAP_ANY)
+    elif sys.platform == "win32":
+        backends = (cv2.CAP_DSHOW, cv2.CAP_MSMF, cv2.CAP_ANY)
+    else:
+        backends = (cv2.CAP_ANY,)
+    camera = None
+    for backend in backends:
+        candidate = cv2.VideoCapture(index, backend)
+        if candidate.isOpened():
+            camera = candidate
+            break
+        candidate.release()
+    if camera is None:
         raise RuntimeError(camera_help(index))
     camera.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
     camera.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)

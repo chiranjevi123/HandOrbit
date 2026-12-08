@@ -1,0 +1,90 @@
+name: Windows build and validation
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-build.txt
+
+      - name: Create environment and install dependencies
+        shell: pwsh
+        run: |
+          py -3.12 -m venv .venv
+          .\.venv\Scripts\python.exe -m pip install --upgrade pip
+          .\.venv\Scripts\python.exe -m pip install -r requirements-build.txt
+
+      - name: Run complete test suite
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe -m unittest discover -v
+
+      - name: Initialize and verify the application
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe earth.py --self-test
+
+      - name: Build portable application
+        shell: pwsh
+        run: .\build_windows.ps1
+
+      - name: Smoke-test packaged application
+        shell: pwsh
+        run: |
+          $application = Join-Path $PWD 'dist\3d-globe\3d-globe.exe'
+          if (-not (Test-Path -LiteralPath $application)) {
+            throw "Packaged executable was not created: $application"
+          }
+          $result = Start-Process -FilePath $application -ArgumentList '--self-test' -Wait -PassThru
+          if ($result.ExitCode -ne 0) {
+            throw "Packaged self-test failed with exit code $($result.ExitCode)"
+          }
+
+      - name: Test installer and uninstaller
+        shell: pwsh
+        run: |
+          $extractRoot = Join-Path $env:RUNNER_TEMP '3d-globe-installer-check'
+          Expand-Archive -LiteralPath (Join-Path $PWD 'dist\3d-globe-windows.zip') `
+            -DestinationPath $extractRoot -Force
+          $package = Join-Path $extractRoot '3d-globe'
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File `
+            (Join-Path $package 'install_windows.ps1')
+          if ($LASTEXITCODE -ne 0) { throw 'Installer script failed.' }
+          $installed = Join-Path $env:LOCALAPPDATA 'Programs\3d-globe\3d-globe.exe'
+          if (-not (Test-Path -LiteralPath $installed)) {
+            throw 'Installer did not create the application executable.'
+          }
+          $result = Start-Process -FilePath $installed -ArgumentList '--self-test' -Wait -PassThru
+          if ($result.ExitCode -ne 0) {
+            throw "Installed app self-test failed with exit code $($result.ExitCode)"
+          }
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File `
+            (Join-Path (Split-Path -Parent $installed) 'uninstall_windows.ps1')
+          if ($LASTEXITCODE -ne 0) { throw 'Uninstaller script failed.' }
+          if (Test-Path -LiteralPath (Split-Path $installed)) {
+            throw 'Uninstaller left the application directory behind.'
+          }
+
+      - name: Upload portable app
+        uses: actions/upload-artifact@v4
+        with:
+          name: 3d-globe-windows-installer-python312
+          path: dist/3d-globe-windows.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14

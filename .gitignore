@@ -5,3 +5,10 @@ __pycache__/
 models/
 exports/
 preview.jpg
+preview_highres_render.png
+preview_fly_to.png
+preview_mission.png
+build/
+dist/
+dist-debug/
+*.spec.bak

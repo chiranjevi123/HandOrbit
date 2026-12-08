@@ -1,0 +1,17 @@
+Country boundary rings: Natural Earth, Admin 0 Countries, 1:110m scale,
+version 5.1.1. The shapefile data is public domain.
+Source: https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/
+
+Earth color texture: NASA Blue Marble: Next Generation with Topography and
+Bathymetry, January 2004 global map, 21,600 x 10,800 source resized to
+8,192 x 4,096 for interactive rendering.
+NASA image courtesy Reto Stockli and Robert Simmon, NASA Earth Observatory.
+Source: https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/
+
+Cloud opacity texture: 8,192 x 4,096 NASA satellite-derived cloud map from the
+2022-07-27 daily-cloud-maps archive; the source PNG alpha channel is stored as
+a grayscale opacity texture. The archive code and image are released under CC0.
+Source: https://github.com/matteason/daily-cloud-maps/releases/tag/2022-07-27
+
+Legacy color/cloud fallback textures are from the Three.js planet examples.
+Source: https://github.com/mrdoob/three.js/tree/dev/examples/textures/planets

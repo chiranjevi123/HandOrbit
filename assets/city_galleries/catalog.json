@@ -1,0 +1,461 @@
+{
+  "attribution": "Photos are Wikimedia Commons works; see per-image source and license.",
+  "cities": {
+    "New Delhi": [
+      {
+        "title": "Red Fort Delhi",
+        "file": "Naubat Khana Interior - Red Fort - Delhi 2014-05-13 3184-3186 Archive.TIF",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Naubat_Khana_Interior_-_Red_Fort_-_Delhi_2014-05-13_3184-3186_Archive.TIF",
+        "author": "Biswarup Ganguly",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "image": "new-delhi/red-fort-delhi.jpg",
+        "width": 1800,
+        "height": 3375,
+        "query": "Red Fort Delhi"
+      },
+      {
+        "title": "Qutb Minar Delhi",
+        "file": "Qutb Minar, Delhi 3062b.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Qutb_Minar,_Delhi_3062b.jpg",
+        "author": "Malakarmithun",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "new-delhi/qutb-minar-delhi.jpg",
+        "width": 1800,
+        "height": 1243,
+        "query": "Qutb Minar Delhi"
+      },
+      {
+        "title": "Humayun's Tomb Delhi",
+        "file": "Humayun’s Tomb Architecture 1.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Humayun%E2%80%99s_Tomb_Architecture_1.jpg",
+        "author": "Komal Sambhudas",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "image": "new-delhi/humayun-s-tomb-delhi.jpg",
+        "width": 1800,
+        "height": 2391,
+        "query": "Humayun's Tomb Delhi"
+      }
+    ],
+    "Mumbai": [
+      {
+        "title": "Gateway of India Mumbai",
+        "file": "Panoramic view of Taj Palace Hotel and Taj Tower with the iconic Gateway of India in the background.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg",
+        "author": "iMahesh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "mumbai/gateway-of-india-mumbai.jpg",
+        "width": 1800,
+        "height": 1012,
+        "query": "Gateway of India Mumbai"
+      },
+      {
+        "title": "Chhatrapati Shivaji Terminus Mumbai",
+        "file": "Chhatrapati Shivaji Terminus 4.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chhatrapati_Shivaji_Terminus_4.jpg",
+        "author": "Yagyaansh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "mumbai/chhatrapati-shivaji-terminus-mumbai.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Chhatrapati Shivaji Terminus Mumbai"
+      },
+      {
+        "title": "Marine Drive Mumbai",
+        "file": "Marine Drive Mumbai 2.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Marine_Drive_Mumbai_2.jpg",
+        "author": "Gannu03",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "mumbai/marine-drive-mumbai.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "Marine Drive Mumbai"
+      }
+    ],
+    "Hyderabad": [
+      {
+        "title": "Charminar Hyderabad",
+        "file": "Charminar curves.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Charminar_curves.jpg",
+        "author": "Sitar51solomon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "hyderabad/charminar-hyderabad.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Charminar Hyderabad"
+      },
+      {
+        "title": "Golconda Fort Hyderabad",
+        "file": "Know Your Army Mela 2025 at Golconda Fort Hyderabad 8.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Know_Your_Army_Mela_2025_at_Golconda_Fort_Hyderabad_8.jpg",
+        "author": "Kavali Chandrakanth KCK",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "hyderabad/golconda-fort-hyderabad.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "Golconda Fort Hyderabad"
+      },
+      {
+        "title": "Hussain Sagar Hyderabad",
+        "file": "People Watching Khiratabad Big Ganesh Immersion at Hussain Sagar.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:People_Watching_Khiratabad_Big_Ganesh_Immersion_at_Hussain_Sagar.jpg",
+        "author": "Kavali Chandrakanth KCK",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "hyderabad/hussain-sagar-hyderabad.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "Hussain Sagar Hyderabad"
+      }
+    ],
+    "New York": [
+      {
+        "title": "Times Square New York City",
+        "file": "Times Square with Father Duffy's statue still wrapped up, 1937.tif",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Times_Square_with_Father_Duffy%27s_statue_still_wrapped_up,_1937.tif",
+        "author": "Peter Sekaer",
+        "license": "Public domain",
+        "license_url": "",
+        "image": "new-york/times-square-new-york-city.jpg",
+        "width": 1800,
+        "height": 1678,
+        "query": "Times Square New York City"
+      },
+      {
+        "title": "Central Park New York City",
+        "file": "Central Park New York October 2016 panorama 1.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_October_2016_panorama_1.jpg",
+        "author": "King of Hearts",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "new-york/central-park-new-york-city.jpg",
+        "width": 1800,
+        "height": 720,
+        "query": "Central Park New York City"
+      },
+      {
+        "title": "Empire State Building New York City",
+        "file": "View from Empire State Building, New York City, 20231001 1512 1371.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:View_from_Empire_State_Building,_New_York_City,_20231001_1512_1371.jpg",
+        "author": "Jakub Hałun",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "image": "new-york/empire-state-building-new-york-city.jpg",
+        "width": 1800,
+        "height": 1202,
+        "query": "Empire State Building New York City"
+      }
+    ],
+    "London": [
+      {
+        "title": "Tower Bridge London",
+        "file": "Indic Wikimedian outing, Tower Bridge, London during Wikimania 2014 (India and Bangladesh).JPG",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Indic_Wikimedian_outing,_Tower_Bridge,_London_during_Wikimania_2014_(India_and_Bangladesh).JPG",
+        "author": "Subhashish Panigrahi",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "london/tower-bridge-london.jpg",
+        "width": 1800,
+        "height": 1192,
+        "query": "Tower Bridge London"
+      },
+      {
+        "title": "Buckingham Palace London",
+        "file": "Buckingham Palace East Gates 2020.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_East_Gates_2020.jpg",
+        "author": "Julian Herzog ( Website )",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "image": "london/buckingham-palace-london.jpg",
+        "width": 1800,
+        "height": 2287,
+        "query": "Buckingham Palace London"
+      },
+      {
+        "title": "Tower of London",
+        "file": "Sunset above Tower of London.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sunset_above_Tower_of_London.jpg",
+        "author": "Fanny-Margarita 22",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "london/tower-of-london.jpg",
+        "width": 1800,
+        "height": 767,
+        "query": "Tower of London"
+      }
+    ],
+    "Tokyo": [
+      {
+        "title": "Sensō-ji Tokyo",
+        "file": "Sensō-ji Tokyo.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sens%C5%8D-ji_Tokyo.jpg",
+        "author": "Mattias Hill",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "image": "tokyo/senso-ji-tokyo.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Sensō-ji Tokyo"
+      },
+      {
+        "title": "Shibuya Crossing Tokyo",
+        "file": "Apr 2018 Shibuya Crossing Tokyo (43991089452).jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apr_2018_Shibuya_Crossing_Tokyo_(43991089452).jpg",
+        "author": "Ben & Gab",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "image": "tokyo/shibuya-crossing-tokyo.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Shibuya Crossing Tokyo"
+      },
+      {
+        "title": "Tokyo Tower",
+        "file": "Tokyo Tower, Minato City.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+        "author": "David Kernan",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "image": "tokyo/tokyo-tower.jpg",
+        "width": 1800,
+        "height": 1012,
+        "query": "Tokyo Tower"
+      }
+    ],
+    "Sydney": [
+      {
+        "title": "Sydney Opera House",
+        "file": "Sydney (AU), Opera House -- 2019 -- 3054.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_3054.jpg",
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "sydney/sydney-opera-house.jpg",
+        "width": 1800,
+        "height": 1012,
+        "query": "Sydney Opera House"
+      },
+      {
+        "title": "Sydney Harbour Bridge",
+        "file": "Sydney (AU), Harbour Bridge -- 2019 -- 2114.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Harbour_Bridge_--_2019_--_2114.jpg",
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "sydney/sydney-harbour-bridge.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Sydney Harbour Bridge"
+      },
+      {
+        "title": "Queen Victoria Building Sydney",
+        "file": "Queen Victoria Building 039.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Building_039.jpg",
+        "author": "Sardaka",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "sydney/queen-victoria-building-sydney.jpg",
+        "width": 1800,
+        "height": 1205,
+        "query": "Queen Victoria Building Sydney"
+      }
+    ],
+    "Paris": [
+      {
+        "title": "Eiffel Tower Paris",
+        "file": "Eiffel Tower in 2022 02.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_in_2022_02.jpg",
+        "author": "Maksim Sokolov (maxergon.com)",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "paris/eiffel-tower-paris.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Eiffel Tower Paris"
+      },
+      {
+        "title": "Louvre Museum Paris",
+        "file": "Louvre Museum, Paris 7 August 2009 009.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Louvre_Museum,_Paris_7_August_2009_009.jpg",
+        "author": "jean-louis Zimmermann from Moulins, FRANCE",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "image": "paris/louvre-museum-paris.jpg",
+        "width": 1800,
+        "height": 1012,
+        "query": "Louvre Museum Paris"
+      },
+      {
+        "title": "Notre-Dame Cathedral Paris",
+        "file": "Notre Dame Cathedral, Paris (47597193232).jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Notre_Dame_Cathedral,_Paris_(47597193232).jpg",
+        "author": "Larry from Charlottetown, PEI, Canada",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "image": "paris/notre-dame-cathedral-paris.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "Notre-Dame Cathedral Paris"
+      }
+    ],
+    "Cairo": [
+      {
+        "title": "Cairo Tower",
+        "file": "Cairo Tower 2012 (1).jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cairo_Tower_2012_(1).jpg",
+        "author": "Radosław Botev",
+        "license": "CC BY 3.0 pl",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+        "image": "cairo/cairo-tower.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "Cairo Tower"
+      },
+      {
+        "title": "Citadel of Cairo",
+        "file": "Scenes from Cairo Citadel 22.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Scenes_from_Cairo_Citadel_22.jpg",
+        "author": "أحمد ناجي",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "cairo/citadel-of-cairo.jpg",
+        "width": 1800,
+        "height": 1012,
+        "query": "Citadel of Cairo"
+      },
+      {
+        "title": "Khan el-Khalili Cairo",
+        "file": "Mixed grill - Khan el-Khalili - Cairo, Egypt.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mixed_grill_-_Khan_el-Khalili_-_Cairo,_Egypt.jpg",
+        "author": "David Berkowitz",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "image": "cairo/khan-el-khalili-cairo.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "Khan el-Khalili Cairo"
+      }
+    ],
+    "Nairobi": [
+      {
+        "title": "Nairobi National Museum",
+        "file": "Gourds used as decorations in the National Museum of Kenya.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Gourds_used_as_decorations_in_the_National_Museum_of_Kenya.jpg",
+        "author": "Timlamec",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "nairobi/nairobi-national-museum.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Nairobi National Museum"
+      },
+      {
+        "title": "Kenyatta International Convention Centre Nairobi",
+        "file": "Kenyatta International Convention Centre, Nairobi, by Karl Henrik Nøstvik architect, entrance.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Kenyatta_International_Convention_Centre,_Nairobi,_by_Karl_Henrik_N%C3%B8stvik_architect,_entrance.jpg",
+        "author": "IndicibleEspace",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "nairobi/kenyatta-international-convention-centre-nairobi.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Kenyatta International Convention Centre Nairobi"
+      },
+      {
+        "title": "Nairobi National Park",
+        "file": "Nairobi National Park, August 2025, Jeromi Mikhael 14.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nairobi_National_Park,_August_2025,_Jeromi_Mikhael_14.jpg",
+        "author": "Jeromi Mikhael",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "nairobi/nairobi-national-park.jpg",
+        "width": 1800,
+        "height": 1201,
+        "query": "Nairobi National Park"
+      }
+    ],
+    "São Paulo": [
+      {
+        "title": "MASP | São Paulo Museum of Art",
+        "file": "Museu de Arte de São Paulo (Exterior).jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Museu_de_Arte_de_S%C3%A3o_Paulo_(Exterior).jpg",
+        "author": "Eugenio Hansen, OFS",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "sao-paulo/museu-de-arte-de-sao-paulo-exterior.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "Museu de Arte de São Paulo Exterior"
+      },
+      {
+        "title": "Ibirapuera Park São Paulo",
+        "file": "Ibirapuera Park, São Paulo 2018 006.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ibirapuera_Park,_S%C3%A3o_Paulo_2018_006.jpg",
+        "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "sao-paulo/ibirapuera-park-sao-paulo.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Ibirapuera Park São Paulo"
+      },
+      {
+        "title": "São Paulo Cathedral",
+        "file": "2018-11-15 - São Paulo Cathedral - 058.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2018-11-15_-_S%C3%A3o_Paulo_Cathedral_-_058.jpg",
+        "author": "Oleg Yunakov",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "sao-paulo/sao-paulo-cathedral.jpg",
+        "width": 1800,
+        "height": 1350,
+        "query": "São Paulo Cathedral"
+      }
+    ],
+    "Singapore": [
+      {
+        "title": "Gardens by the Bay Singapore",
+        "file": "Singapore (SG), Gardens By The Bay -- 2019 -- 4468.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Gardens_By_The_Bay_--_2019_--_4468.jpg",
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "singapore/gardens-by-the-bay-singapore.jpg",
+        "width": 1800,
+        "height": 1012,
+        "query": "Gardens by the Bay Singapore"
+      },
+      {
+        "title": "Merlion Park Singapore",
+        "file": "Marina Bay Sands view from Merlion Park, Singapore (Ank Kumar) 01.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_view_from_Merlion_Park,_Singapore_(Ank_Kumar)_01.jpg",
+        "author": "Ank Kumar",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "singapore/merlion-park-singapore.jpg",
+        "width": 1800,
+        "height": 1200,
+        "query": "Merlion Park Singapore"
+      },
+      {
+        "title": "Marina Bay Sands Singapore",
+        "file": "Puente Helix, museo ArtScience y hotel Marina Bay Sands, Marina Bay, Singapur, 2023-08-17, DD 67-69 HDR.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Puente_Helix,_museo_ArtScience_y_hotel_Marina_Bay_Sands,_Marina_Bay,_Singapur,_2023-08-17,_DD_67-69_HDR.jpg",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "image": "singapore/marina-bay-sands-singapore.jpg",
+        "width": 1800,
+        "height": 1023,
+        "query": "Marina Bay Sands Singapore"
+      }
+    ]
+  }
+}
